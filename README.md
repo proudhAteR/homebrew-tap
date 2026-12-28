@@ -11,7 +11,7 @@ bloom --version
 
 To upgrade, run `brew update` followed by `brew upgrade proudhater/tap/bloom-alpha`. If you previously installed from source, check `command -v bloom` for another copy earlier in your PATH.
 
-The initial 0.2.0-alpha.1 formula builds from the [published source](https://github.com/proudhAteR/bloom/releases/tag/v0.2.0-alpha.1) using Bun as a build dependency. Later versions use release binaries for Apple Silicon, Intel Macs, and glibc Linux on ARM64 and x64. Install only one channel at a time because all provide the same command.
+Run `brew info proudhater/tap/bloom-alpha` to see the version available from the tap and `bloom --version` to check your installed copy. Install only one channel at a time because all provide the same command.
 
 ## Maintenance
 
