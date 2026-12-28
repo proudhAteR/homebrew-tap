@@ -1,15 +1,15 @@
 # Homebrew tap for Bloom
 
-Install Bloom on macOS or Linux. Review the [formula](Formula/bloom.rb) before trusting it. If your Homebrew version predates `brew trust`, skip the second command.
+Install Bloom on macOS or Linux. Use the full formula name because the short name can select an unrelated cask. Review the [formula](Formula/bloom.rb) before trusting it. If your Homebrew version predates `brew trust`, skip the second command.
 
 ```sh
 brew tap proudhater/tap
 brew trust --formula proudhater/tap/bloom
-brew install bloom
+brew install proudhater/tap/bloom
 bloom --version
 ```
 
-To update, run `brew update` followed by `brew upgrade bloom`. To uninstall, run `brew uninstall bloom`. If you previously installed from source, check `type -a bloom` for another copy earlier in your PATH.
+To update, run `brew update` followed by `brew upgrade proudhater/tap/bloom`. To uninstall, run `brew uninstall proudhater/tap/bloom`. If you previously installed from source, check `type -a bloom` for another copy earlier in your PATH.
 
 Run `brew info proudhater/tap/bloom` to see the available version. Homebrew installs a prebuilt executable when available and handles build dependencies for source releases.
 
