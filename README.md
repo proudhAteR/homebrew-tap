@@ -1,20 +1,22 @@
 # Homebrew tap for Bloom
 
-Install the alpha on macOS or Linux with Homebrew. Review the [formula](Formula/bloom-alpha.rb) before trusting it. If your version of Homebrew predates `brew trust`, skip that line.
+Install Bloom on macOS or Linux. Review the [formula](Formula/bloom.rb) before trusting it. If your Homebrew version predates `brew trust`, skip the second command.
 
 ```sh
 brew tap proudhater/tap
-brew trust --formula proudhater/tap/bloom-alpha
-brew install proudhater/tap/bloom-alpha
+brew trust --formula proudhater/tap/bloom
+brew install bloom
 bloom --version
 ```
 
-To upgrade, run `brew update` followed by `brew upgrade proudhater/tap/bloom-alpha`. If you previously installed from source, check `command -v bloom` for another copy earlier in your PATH.
+To update, run `brew update` followed by `brew upgrade bloom`. To uninstall, run `brew uninstall bloom`. If you previously installed from source, check `type -a bloom` for another copy earlier in your PATH.
 
-Run `brew info proudhater/tap/bloom-alpha` to see the version available from the tap and `bloom --version` to check your installed copy. Install only one channel at a time because all provide the same command.
+Run `brew info proudhater/tap/bloom` to see the available version. Homebrew installs a prebuilt executable when available and handles build dependencies for source releases.
 
 ## Maintenance
 
-The Ubuntu workflow checks public Bloom releases every six hours. Run **Update Bloom formulae** manually in Actions for an immediate check or re-enable it there if GitHub pauses scheduled runs after inactivity. It validates all four release asset digests against the checksum file before updating the relevant formula. Alpha, beta and rc releases have separate suffixes. Stable releases use `bloom`.
+The Ubuntu workflow checks public Bloom releases every six hours. It selects the highest stable version, using prereleases only until the first stable release. Drafts are ignored. Run **Update Bloom formula** manually in Actions to check immediately or re-enable it if GitHub pauses scheduled runs after inactivity.
+
+The updater verifies the four binary digests against the release checksums. A release without binaries uses a checksum-pinned source archive. Incomplete or mismatched uploads stop the update and leave the published formula unchanged.
 
 Run `python3 -B -m unittest discover -s scripts` locally. With GitHub CLI authenticated, `python3 scripts/update.py` updates the working tree without committing.
