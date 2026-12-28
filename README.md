@@ -1,8 +1,10 @@
 # Homebrew tap for Bloom
 
-Install the alpha on macOS or Linux with Homebrew.
+Install the alpha on macOS or Linux with Homebrew. Review the [formula](Formula/bloom-alpha.rb) before trusting it. If your version of Homebrew predates `brew trust`, skip that line.
 
 ```sh
+brew tap proudhater/tap
+brew trust --formula proudhater/tap/bloom-alpha
 brew install proudhater/tap/bloom-alpha
 bloom --version
 ```
