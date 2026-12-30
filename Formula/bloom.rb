@@ -1,28 +1,28 @@
 class Bloom < Formula
   desc "Apply shared settings across application configuration files"
   homepage "https://github.com/proudhAteR/bloom"
-  version "0.2.0-alpha.2"
+  version "0.3.0-alpha.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/proudhAteR/bloom/releases/download/v0.2.0-alpha.2/bloom-darwin-arm64.tar.gz"
-      sha256 "d7f799a1b4109f14e1c5feb0112248e43b7576c2c0a861fc5a999df1a22e9397"
+      url "https://github.com/proudhAteR/bloom/releases/download/v0.3.0-alpha.1/bloom-darwin-arm64.tar.gz"
+      sha256 "62e9ae9e8796b339373b3ae46d628bc94e37c6efb129936c44e14e25d902b3ef"
     end
     on_intel do
-      url "https://github.com/proudhAteR/bloom/releases/download/v0.2.0-alpha.2/bloom-darwin-x64.tar.gz"
-      sha256 "281e883bebb68771ac940e1264636253e024cbdd3de0f939b0318632f5eb12ff"
+      url "https://github.com/proudhAteR/bloom/releases/download/v0.3.0-alpha.1/bloom-darwin-x64.tar.gz"
+      sha256 "6b6b6ce527ccdc5434aca6170c5002b51b1a72646ac4544e0b6ecd5387465aab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/proudhAteR/bloom/releases/download/v0.2.0-alpha.2/bloom-linux-arm64.tar.gz"
-      sha256 "33c95de0c65dac2f6d622212050be0e2dc7048cc8a1cbd70314d7a0ed5318a0c"
+      url "https://github.com/proudhAteR/bloom/releases/download/v0.3.0-alpha.1/bloom-linux-arm64.tar.gz"
+      sha256 "e90fcdb3068761b644a67db40dfbdc726dc226721143265643fc86ea267ac84c"
     end
     on_intel do
-      url "https://github.com/proudhAteR/bloom/releases/download/v0.2.0-alpha.2/bloom-linux-x64.tar.gz"
-      sha256 "e9a91c470389b4d2e54e4616b00a601adedb7d55370ee9b1c92f37ad773f7b9d"
+      url "https://github.com/proudhAteR/bloom/releases/download/v0.3.0-alpha.1/bloom-linux-x64.tar.gz"
+      sha256 "97a3422e7abbef75aeba981bd28e292002e78b59ae9ccc32565304a4f0701bca"
     end
   end
 
