@@ -104,6 +104,17 @@ def render(release):
 ''' + install + '''
   end
 
+  # Run the installed executable once so the first user command starts promptly.
+  if respond_to?(:post_install_steps)
+    post_install_steps do
+      run "bloom", base: :bin, args: ["--version"]
+    end
+  else
+    def post_install
+      system bin/"bloom", "--version"
+    end
+  end
+
   test do
     assert_equal version.to_s, shell_output("#{bin}/bloom --version").strip
   end
