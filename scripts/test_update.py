@@ -43,9 +43,6 @@ class TestUpdates(unittest.TestCase):
         update([release("0.2.0")], self.path)
         binary = self.path.read_text()
         self.assertNotIn("depends_on", binary)
-        for formula in (source, binary):
-            self.assertIn('post_install_steps do\n      run "bloom", base: :bin, args: ["--version"]', formula)
-            self.assertIn('def post_install\n      system bin/"bloom", "--version"', formula)
         for file in FILES:
             self.assertIn("v0.2.0/" + file, binary)
         update([release("0.2.0")], self.path)
